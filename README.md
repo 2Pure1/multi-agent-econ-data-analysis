@@ -13,34 +13,62 @@ A sophisticated multi-agent system for economic data analysis using Google's ADK
 ## Project Structure
 
 economic-multiagent-analysis/
+
 ├── README.md
+
 ├── requirements.txt
+
 ├── setup.py
+
 ├── src/
+
 │   ├── __init__.py
+
 │   ├── agents/
+
 │   │   ├── __init__.py
+
 │   │   ├── data_collector.py
+
 │   │   ├── economic_analyzer.py
+
 │   │   ├── visualization_agent.py
+
 │   │   └── coordinator.py
+
 │   ├── data/
+
 │   │   ├── __init__.py
+
 │   │   └── schemas.py
+
 │   ├── utils/
+
 │   │   ├── __init__.py
+
 │   │   └── helpers.py
+
 │   └── examples/
+
 │       ├── __init__.py
+
 │       ├── basic_analysis.py
+
 │       └── advanced_workflow.py
+
 ├── tests/
+
 │   ├── __init__.py
+
 │   └── test_agents.py
+
 ├── notebooks/
+
 │   └── demo.ipynb
+
 └── config/
-    └── agent_config.yaml
+
+   └── agent_config.yaml
 
 ## Quick Start
 

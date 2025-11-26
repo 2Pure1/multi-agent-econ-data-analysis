@@ -5,7 +5,7 @@ A sophisticated multi-agent system for economic data analysis using Google's ADK
 ## Features
 
 - **Multi-Agent Architecture**: Specialized agents for data collection, analysis, and visualization
-- **Real-time Data**: Integration with Yahoo Finance and FRED API
+- **Real-time Data**: Integration with BEA API
 - **Advanced Analytics**: Trend analysis, volatility metrics, correlation studies
 - **Interactive Dashboards**: Plotly-based visualizations
 - **Google Cloud Integration**: Vertex AI for advanced ML capabilities
